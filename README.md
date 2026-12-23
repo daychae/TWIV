@@ -1,32 +1,31 @@
 # TWIV
 
-**A twist-based tangible interface for voice recording.**
+**A screenless voice recorder made of four stacked cubes.**
 
-TWIV is a voice recorder built from four cubes. Each cube twists 45° to the left or right, and each turn triggers a recording function such as record, play, stop, pause, rewind or fast-forward. There are no buttons: the rotation of the cubes is the whole interface.
-
-Its monochrome metallic body, softened edges and minimal detailing follow the principles of calm technology: the object supports the user without asking for their attention.
+You operate TWIV by twisting. The bottom cube is the handle. Each of the three cubes above it holds one voice memo: turn it right to record, left to play, and back to the center to rest. There is no screen and no light, so the device's state is meant to be read by hand.
 
 - **Type**: Independent project · industrial and interaction design
-- **Timeline**: Began as my BFA senior-year project (2019); development resumed in 2025
-- **Role**: Solo — concept, interaction and industrial design, 3D modeling, rendering, prototyping and branding
-- **Recognition**: Shortlisted, VAND Design Award 2025 — the jury cited its "mastery of Meaningful Silence"
-- **Portfolio**: [View the project](https://daychae.github.io/projects/twiv/?utm_source=github)
+- **Timeline**: Began as my B.F.A. senior-year project (2019); resumed in 2025 and ongoing
+- **Recognition**: Shortlisted, VAND Design Award 2025 (an earlier version)
+- **Portfolio**: [View the project](https://daychae.github.io/projects/twiv/?utm_source=github), with a 3D model you can turn
 
-## Interaction
+## How it works
 
-- Four cubes, each mapped to recording functions; a 45° twist left or right triggers a function.
-- Each cube has its own torque, rotation limit and mechanical feedback, so the hand can tell the cubes apart and learn them through muscle memory, for eyes-free use.
+- **One cube is one memo.** The object itself is the list, so there are no files to search.
+- **Position is the state.** Every cube has a vertical groove on its front. At rest, the grooves form one line. When a cube is turned, the line breaks at that point, and the direction of the break shows whether it is set to record or to play.
+- **Dots name the memo.** One, two, or three dots beside the groove tell you which memo it is.
+- **Recording takes more force to start.** A new recording erases the old one, so the center notch has a steep wall toward record and a gentle ramp toward play.
 
 ## Status
 
-🚧 **Work in progress.** I am now building a working prototype to explore the relationship between physical manipulation and intuitive interaction. Firmware and hardware notes will be added here as the prototype develops.
+🚧 **Work in progress.** The fourth version is 3D-printed, as 22 mm cubes. It does not record yet, and I have not yet tested whether people can tell the positions apart without looking.
 
-## Roadmap
+## Next
 
-- [ ] Rotation sensing for each cube
-- [ ] Mapping twists to recording functions
-- [ ] Mechanical feedback (torque and detents) per cube
-- [ ] First working prototype
+- [ ] Sense each cube's position (planned: magnets and reed switches)
+- [ ] Connect one recording module per memo (circuit in design)
+- [ ] First working model, with its electronics outside the cubes
+- [ ] Test with people, without looking: distinct versus identical detents
 
 ## Author
 
