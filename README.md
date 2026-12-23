@@ -7,10 +7,10 @@ TWIV is a voice recorder built from four cubes. Each cube twists 45° to the lef
 Its monochrome metallic body, softened edges and minimal detailing follow the principles of calm technology: the object supports the user without asking for their attention.
 
 - **Type**: Independent project · industrial and interaction design
-- **Timeline**: Began as my BFA senior-year project (2019); development resumed in 2026
+- **Timeline**: Began as my BFA senior-year project (2019); development resumed in 2025
 - **Role**: Solo — concept, interaction and industrial design, 3D modeling, rendering, prototyping and branding
-- **Recognition**: Shortlisted, Vand Design Award 2026 — the jury cited its "mastery of Meaningful Silence"
-- **Portfolio**: [daychae.github.io/projects/twiv](https://daychae.github.io/projects/twiv/?utm_source=github)
+- **Recognition**: Shortlisted, VAND Design Award 2025 — the jury cited its "mastery of Meaningful Silence"
+- **Portfolio**: [View the project](https://daychae.github.io/projects/twiv/?utm_source=github)
 
 ## Interaction
 
@@ -30,4 +30,4 @@ Its monochrome metallic body, softened edges and minimal detailing follow the pr
 
 ## Author
 
-Day Chae · [daychae.github.io](https://daychae.github.io/?utm_source=github)
+[Day Chae](https://daychae.github.io/?utm_source=github)
