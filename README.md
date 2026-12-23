@@ -10,7 +10,7 @@ Its monochrome metallic body, softened edges and minimal detailing follow the pr
 - **Timeline**: Began as my BFA senior-year project (2019); development resumed in 2026
 - **Role**: Solo — concept, interaction and industrial design, 3D modeling, rendering, prototyping and branding
 - **Recognition**: Shortlisted, Vand Design Award 2026 — the jury cited its "mastery of Meaningful Silence"
-- **Portfolio**: https://daychae.github.io/projects/twiv/
+- **Portfolio**: [daychae.github.io/projects/twiv](https://daychae.github.io/projects/twiv/?utm_source=github)
 
 ## Interaction
 
@@ -30,4 +30,4 @@ Its monochrome metallic body, softened edges and minimal detailing follow the pr
 
 ## Author
 
-Day Chae · [daychae.github.io](https://daychae.github.io)
+Day Chae · [daychae.github.io](https://daychae.github.io/?utm_source=github)
